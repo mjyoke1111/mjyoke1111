@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="mjyoke1111 — Independent AI benchmarks, browser games, and open experiment labs" width="100%">
+  <img src="assets/profile-banner.png" alt="mjyoke1111: Independent AI benchmarks, browser games, and open experiment labs" width="100%">
 </p>
 
 <p align="center">
