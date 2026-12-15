@@ -16,7 +16,7 @@
 
 # mjyoke1111
 
-Independent AI studio building frontier-model visual output galleries, AI-built playable browser games, reproducible agent safety labs, open API directories, and multi-account harness plugins. Every showcase publishes verifiable artifacts and recorded runs you can inspect directly.
+Independent AI studio building frontier-model visual output galleries, AI-built playable browser games, reproducible agent safety labs, open API directories, and Rust-accelerated DeepSeek Harness & Android open tooling. Every showcase publishes verifiable artifacts, benchmarks, and recorded runs you can inspect directly.
 
 <p align="center">
   <img src="assets/brand/poster.png" alt="Studio public experiments, benchmarks, and tools overview" width="100%">
@@ -25,15 +25,25 @@ Independent AI studio building frontier-model visual output galleries, AI-built 
 ## Live Showcases and Public Projects
 
 - **[easyPLAY](https://github.com/mjyoke1111/EasyPlay)** (`v3.5.0` · MIT): free, open-source multiplatform cinema media player & self-hosted Stremio/Nuvio addon engine with a 32-op Rust N-API accelerator, Multi-Debrid Cloud, 100k IPTV, and continuous verification across 7 real hardware-accelerated OS emulators (Windows, macOS, Linux, Samsung Tizen 5.0–10.0, LG webOS 4–24, Android/Fire TV, iOS & Web). [Homepage & Demos](https://mjyoke1111.github.io/EasyPlay/) · [Samsung TV BYO](https://github.com/mjyoke1111/EasyPlay-Tizen) · [`llms.txt`](https://mjyoke1111.github.io/EasyPlay/llms.txt) [![CI](https://github.com/mjyoke1111/EasyPlay/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/EasyPlay/actions/workflows/ci.yml) [![Real OS Emulators](https://github.com/mjyoke1111/EasyPlay/actions/workflows/emulator-e2e.yml/badge.svg)](https://github.com/mjyoke1111/EasyPlay/actions/workflows/emulator-e2e.yml)
-- **[DSH WorkBuddy Pro](https://github.com/mjyoke1111/dsh-workbuddy-pro)**: smart multi-account WorkBuddy / CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI, and DSH-Go) with credit-expiry routing, scoped cooldowns, live telemetry, and 376 passing unit tests. [Homepage](https://mjyoke1111.github.io/dsh-workbuddy-pro/) [![CI](https://github.com/mjyoke1111/dsh-workbuddy-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/dsh-workbuddy-pro/actions/workflows/ci.yml)
+- **[DSH WorkBuddy Pro](https://github.com/mjyoke1111/dsh-workbuddy-pro)**: smart multi-account WorkBuddy / CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI, and DSH-Go) with credit-expiry routing, scoped cooldowns, live telemetry, `rust/wbpro-fast` Rust N-API v3 acceleration (**5.03×** SSE telemetry, **2.75×** candidate scoring, **1.81×** batch quota), and **382/382** passing tests in both Rust and JS fallback modes. [Homepage](https://mjyoke1111.github.io/dsh-workbuddy-pro/) [![CI](https://github.com/mjyoke1111/dsh-workbuddy-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/dsh-workbuddy-pro/actions/workflows/ci.yml)
 - **[Portfolio Hub](https://www.mjyoke1111.biz.id/)**: unified live overview aggregating current metrics and finished outputs across the model reviewer, game arcade, experiment labs, and media channels.
 - **[AI Model Reviewer](https://mr.mjyoke1111.biz.id/)**: side-by-side creative output gallery (SVG, Three.js, Blender, HTML simulations, and motion posters) across coding agents and raw model APIs, with recorded prompts and provisional judge runs.
 - **[AI Game Studio](https://games.mjyoke1111.biz.id/)**: arcade of playable browser games built end-to-end by AI coding agents from frozen briefs, with per-game build records and controls.
 - **[JevLab](https://jev.lab.mjyoke1111.biz.id/)** and **[Labs Hub](https://lab.mjyoke1111.biz.id/)**: reproducible research notes and recorded-answer replays measuring where typed model judgements improve agent reliability.
 - **[Agent Eval Starter](https://agent-gate-audit.pages.dev/)**: public sample benchmark and audit starter page from the Jev Labs evaluation track.
 - **[Free AI Model Hunter](https://free-ai-model-hunter.vercel.app/)**: curated directory of legitimate free-tier AI model API routes, limits, and verification notes.
-- **[Project Links Directory](https://mjyoke1111.github.io/links/)** ([`mjyoke1111/links`](https://github.com/mjyoke1111/links)): static directory homepage linking all public studio sites under Apache-2.0. [![CI](https://github.com/mjyoke1111/links/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/links/actions/workflows/ci.yml)
+- **[Project Links Directory](https://mjyoke1111.github.io/links/)** ([`mjyoke1111/links`](https://github.com/mjyoke1111/links)): static directory homepage linking all public studio sites and open-source tools under Apache-2.0. [![CI](https://github.com/mjyoke1111/links/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/links/actions/workflows/ci.yml)
 - **[Game Trailers](https://github.com/mjyoke1111/game-trailers)** ([Releases](https://github.com/mjyoke1111/game-trailers/releases)): vertical (9:16) and landscape (16:9) H.264 gameplay trailers, render specs, and SHA-256 digests for studio browser games.
+
+## DeepSeek Harness & Android Open Tooling
+
+- **[DSH Feather (`dsh-Go`)](https://github.com/mjyoke1111/dsh-Go)** (`v3.1.0` · AGPL-3.0): ultra-lightweight multi-platform DeepSeek Harness client (`12.10 MB` APK, `13.78 MB` Linux x64, 6 minimal Android permissions) with `>3,100×` C11/SIMD FFI SSH crypto (43 ASan+UBSan+LSan verified symbols) and `rust/feather-fast` C-ABI acceleration (**20.24×** UTF-8 ring-buffer compaction, **13.97×** parallel SHA-256 manifest verification, **7.81×** ANSI/VT100 strip & search). [Homepage](https://mjyoke1111.github.io/dsh-Go/)
+- **[DSH AGY Link](https://github.com/mjyoke1111/dsh-agy-link)**: enhanced Antigravity (`agy` CLI/ACP) bridge for DeepSeek Harness with 12-language live UI, background-worker protection, `rust/agy-link-fast` Rust N-API v3 acceleration (**2.83×** ACP NDJSON framing, **2.54×** background signal scan, **2.11×** FNV-1a tool-alias compaction), and **2,391/2,391** passing tests in both Rust and JS fallback modes.
+- **[DSH Gemini Web](https://github.com/mjyoke1111/dsh-gemini-web)**: one-command Gemini Web cookie-quota provider and `gemini-web2api-go` bridge featuring a zero-allocation Go SSE writer (**17.38×**, `31 → 0 allocs/op`), `rust/gemini-web-fast` Rust N-API v3 engine (**6.05×** SSE parse, **4.33×** token estimation, **3.07×** cookie JSON, **2.26×** secret redaction), atomic `0600` installer hardening, and `go test -race` clean.
+- **[DSH Go Colab](https://github.com/mjyoke1111/dsh-go-colab)**: Google Colab compute-unit dashboard plugin for DSH-Go with live CU balance, burn rate, one-tap session stop, and `rust/colab-dash-fast` Rust N-API v3 acceleration (**15.33×** Neumaier burn-rate window stats, **2.80×** multi-file history scan, **2.73×** JSONL aggregation).
+- **[Morphe Patch Source (`mjyoke-morphe-patches`)](https://github.com/mjyoke1111/mjyoke-morphe-patches)**: unified stock-first Morphe patch source for X (Twitter) and Google Photos with `rust/morphe-audit-fast` parallel repo auditor (**27.09×** across 690 `.kt`/`.java` files, 155 patches, 416 fingerprints), **173.32×** zero-alloc SHA-1 hex, bounded LRU caches, and **20/20** JUnit tests.
+- **[G Photos Ultimate](https://github.com/mjyoke1111/gphotos-ultimate)** (`GPL-3.0`): Morphe patch bundle for Google Photos (`8.0.0–8.4.0`) with Pixel spoofing, EXIF scrubbing, telemetry removal, AMOLED theme, **174.72×** SHA-1 hex, **3.35×** hoisted filename date parsing, R8 + AnimalSniffer verified `.mpp` build, and **17/17** JUnit + **531/531** offline regression checks. [Homepage](https://mjyoke1111.github.io/gphotos-ultimate/)
+- **[X Enhanced](https://github.com/mjyoke1111/x-enhanced)** (`GPL-3.0`): 205-patch Morphe bundle for X (Twitter) and Instagram with ad removal, media downloads, translation, bookmark folders, **2.48×** cached MobileConfig reflection, **2.47×** hoisted video resolution parsing, thread-safe hook flags, and **18/18** JUnit tests.
 
 ## Media and Channels
 
@@ -42,6 +52,6 @@ Independent AI studio building frontier-model visual output galleries, AI-built 
 
 ## Engineering and Security Standards
 
-- **Public outputs first:** live galleries publish verifiable renders, playable builds, and reproducible scripts rather than cherry-picked claims.
-- **Automated gates:** public repositories run CI tests, CodeQL static analysis, Gitleaks secret scanning, and Dependabot security updates.
+- **Public outputs first:** live galleries and native Rust/C11/Go/JVM toolchains publish verifiable renders, playable builds, and reproducible before/after benchmarks rather than cherry-picked claims.
+- **Automated gates:** public repositories run CI tests (dual-mode native + fallback parity), `cargo clippy -D warnings`, CodeQL static analysis, Gitleaks secret scanning, and Dependabot security updates.
 - **Security disclosures:** see [`SECURITY.md`](SECURITY.md).
