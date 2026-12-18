@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mjyoke1111.biz.id/"><img src="assets/brand/btn-portfolio.svg" alt="Portfolio Hub"></a>
-  <a href="https://mr.mjyoke1111.biz.id/"><img src="assets/brand/btn-reviewer.svg" alt="Model Reviewer"></a>
-  <a href="https://games.mjyoke1111.biz.id/"><img src="assets/brand/btn-arcade.svg" alt="Game Studio"></a>
-  <a href="https://jev.lab.mjyoke1111.biz.id/"><img src="assets/brand/btn-labs.svg" alt="JevLab"></a>
+  <a href="https://portfolio.mjyoke1111.xyz/"><img src="assets/brand/btn-portfolio.svg" alt="Portfolio Hub"></a>
+  <a href="https://reviews.mjyoke1111.xyz/"><img src="assets/brand/btn-reviewer.svg" alt="Model Reviewer"></a>
+  <a href="https://games.mjyoke1111.xyz/"><img src="assets/brand/btn-arcade.svg" alt="Game Studio"></a>
+  <a href="https://jev.mjyoke1111.xyz/"><img src="assets/brand/btn-labs.svg" alt="JevLab"></a>
   <a href="https://mjyoke1111.github.io/dsh-workbuddy-pro/"><img src="assets/brand/btn-wbpro.svg" alt="WorkBuddy Pro"></a>
 </p>
 
@@ -33,13 +33,13 @@ Independent AI studio building frontier-model visual output galleries, AI-built 
 
 - **[easyPLAY](https://github.com/mjyoke1111/EasyPlay)** (`v3.9.5` · MIT): free, open-source multiplatform cinema media player & self-hosted Stremio/Nuvio addon engine with a 34-op Rust N-API accelerator (`matchDebridCloudBatchNative` `3.06×`, `probeManifestNative` `4.16×`), Multi-Debrid Cloud, 100k IPTV, `669 KB` Samsung Tizen BYO `.wgt`, security hardening (**7/7** red-team stress suite), **676** unit/security tests, and continuous verification across 7 real hardware-accelerated OS emulators and 13-surface (18-persona) Autonomous End-User QA (Windows, macOS, Linux, Samsung Tizen 5.0–10.0, LG webOS 4–24, Android/Fire TV, iOS & Web). [Homepage & Demos](https://mjyoke1111.github.io/EasyPlay/) · [Samsung TV BYO](https://github.com/mjyoke1111/EasyPlay-Tizen) · [`llms.txt`](https://mjyoke1111.github.io/EasyPlay/llms.txt) [![CI](https://github.com/mjyoke1111/EasyPlay/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/EasyPlay/actions/workflows/ci.yml) [![Real OS Emulators](https://github.com/mjyoke1111/EasyPlay/actions/workflows/emulator-e2e.yml/badge.svg)](https://github.com/mjyoke1111/EasyPlay/actions/workflows/emulator-e2e.yml) [![End-User QA](https://github.com/mjyoke1111/EasyPlay/actions/workflows/end-user-agent-qa.yml/badge.svg)](https://github.com/mjyoke1111/EasyPlay/actions/workflows/end-user-agent-qa.yml)
 - **[DSH WorkBuddy Pro](https://github.com/mjyoke1111/dsh-workbuddy-pro)**: smart multi-account WorkBuddy / CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI, and DSH-Go) with credit-expiry routing, scoped cooldowns, live telemetry, `rust/wbpro-fast` Rust N-API v3 acceleration (**5.03×** SSE telemetry, **2.75×** candidate scoring, **1.81×** batch quota), and **382/382** passing tests in both Rust and JS fallback modes. [Homepage](https://mjyoke1111.github.io/dsh-workbuddy-pro/) [![CI](https://github.com/mjyoke1111/dsh-workbuddy-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/dsh-workbuddy-pro/actions/workflows/ci.yml)
-- **[Portfolio Hub](https://www.mjyoke1111.biz.id/)**: unified live overview aggregating current metrics and finished outputs across the model reviewer, game arcade, experiment labs, and media channels.
-- **[AI Model Reviewer](https://mr.mjyoke1111.biz.id/)**: side-by-side creative output gallery (SVG, Three.js, Blender, HTML simulations, and motion posters) across coding agents and raw model APIs, with recorded prompts and provisional judge runs.
-- **[AI Game Studio](https://games.mjyoke1111.biz.id/)**: arcade of playable browser games built end-to-end by AI coding agents from frozen briefs, with per-game build records and controls.
-- **[JevLab](https://jev.lab.mjyoke1111.biz.id/)** and **[Labs Hub](https://lab.mjyoke1111.biz.id/)**: reproducible research notes and recorded-answer replays measuring where typed model judgements improve agent reliability.
-- **[Agent Eval Starter](https://agent-gate-audit.pages.dev/)**: public sample benchmark and audit starter page from the Jev Labs evaluation track.
+- **[Portfolio Hub](https://portfolio.mjyoke1111.xyz/)**: unified live overview aggregating current metrics and finished outputs across the model reviewer, game arcade, experiment labs, and media channels.
+- **[AI Model Reviewer](https://reviews.mjyoke1111.xyz/)**: side-by-side creative output gallery (SVG, Three.js, Blender, HTML simulations, and motion posters) across coding agents and raw model APIs, with recorded prompts and provisional judge runs.
+- **[AI Game Studio](https://games.mjyoke1111.xyz/)**: arcade of playable browser games built end-to-end by AI coding agents from frozen briefs, with per-game build records and controls.
+- **[JevLab](https://jev.mjyoke1111.xyz/)** and **[Labs Hub](https://labs.mjyoke1111.xyz/)**: reproducible research notes and recorded-answer replays measuring where typed model judgements improve agent reliability.
+- **[Agent Eval Starter](https://audit.mjyoke1111.xyz/)**: public sample benchmark and audit starter page from the Jev Labs evaluation track.
 - **[Free AI Model Hunter](https://free-ai-model-hunter.vercel.app/)**: curated directory of legitimate free-tier AI model API routes, limits, and verification notes.
-- **[Project Links Directory](https://mjyoke1111.github.io/links/)** ([`mjyoke1111/links`](https://github.com/mjyoke1111/links)): static directory homepage linking all public studio sites and open-source tools under Apache-2.0. [![CI](https://github.com/mjyoke1111/links/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/links/actions/workflows/ci.yml)
+- **[Project Links Directory](https://mjyoke1111.xyz/)** ([`mjyoke1111/links`](https://github.com/mjyoke1111/links)): static directory homepage linking all public studio sites and open-source tools under Apache-2.0. [![CI](https://github.com/mjyoke1111/links/actions/workflows/ci.yml/badge.svg)](https://github.com/mjyoke1111/links/actions/workflows/ci.yml)
 - **[Game Trailers](https://github.com/mjyoke1111/game-trailers)** ([Releases](https://github.com/mjyoke1111/game-trailers/releases)): vertical (9:16) and landscape (16:9) H.264 gameplay trailers, render specs, and SHA-256 digests for studio browser games.
 
 ## DeepSeek Harness & Android Open Tooling
