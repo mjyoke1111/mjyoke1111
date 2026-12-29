@@ -15,10 +15,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mjyoke1111/mjyoke1111/stargazers"><img src="https://img.shields.io/github/stars/mjyoke1111/mjyoke1111?style=for-the-badge&color=FBBF24&label=Stars" alt="GitHub Stars"></a>
-  <a href="https://github.com/mjyoke1111/mjyoke1111/network/members"><img src="https://img.shields.io/github/forks/mjyoke1111/mjyoke1111?style=for-the-badge&color=38BDF8&label=Forks" alt="GitHub Forks"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/mjyoke1111/mjyoke1111?style=for-the-badge&color=A78BFA&label=License" alt="License: Apache-2.0"></a>
-  <a href="https://buymeacoffee.com/mjyoke1111"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=071222&labelColor=0B192E" alt="Buy Me a Coffee"></a>
+  <a href="https://github.com/mjyoke1111/mjyoke1111/stargazers"><img src="docs/badge-stars.svg" alt="GitHub Stars"></a>
+  <a href="https://github.com/mjyoke1111/mjyoke1111/network/members"><img src="docs/badge-forks.svg" alt="GitHub Forks"></a>
+  <a href="LICENSE"><img src="docs/badge-license.svg" alt="License: Apache-2.0"></a>
+  <a href="https://buymeacoffee.com/mjyoke1111"><img src="docs/badge-buy-me-a-coffee.svg" alt="Buy Me a Coffee"></a>
 </p>
 
 # mjyoke1111
